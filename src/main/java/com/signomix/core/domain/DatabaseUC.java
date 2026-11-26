@@ -128,7 +128,7 @@ public class DatabaseUC {
 
     @ConfigProperty(
         name = "signomix.data.retention.primary",
-        defaultValue = "30"
+        defaultValue = "365"
     )
     int primaryDataRetention;
 
